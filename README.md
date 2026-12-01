@@ -12,16 +12,10 @@
 /_/ \_\___/\___/ \___/  |_|   |_|  |_|___|
 ```
 
-```json
-{
-  "education": "B.Tech in CSE (Data Science) @ IILM University, Greater Noida (2023–2027)",
-  "experience": "Data Science Virtual Intern @ AICTE – EduSkills Foundation (Siemens-Supported)",
-  "focus_areas": ["SQL", "Python", "BI Reporting", "Fraud/Anomaly Detection", "Retail Finance Risk Analytics"],
-  "open_to": ["Data Analyst", "Risk Analytics", "Data Science Internships & Roles"]
-}
-```
-
-> 🎯 **Core Domains:** <kbd>SQL</kbd> <kbd>Python</kbd> <kbd>Power BI</kbd> <kbd>Scikit-Learn</kbd> <kbd>Anomaly Detection</kbd> <kbd>Node.js</kbd>
+- Pursuing **B.Tech in CSE (Data Science)** at IILM University (2023–2027)
+- Built and deployed **[MotoPool](https://moto-pool.vercel.app)**, a full-stack ride-sharing platform with live maps and OTP auth
+- Developed a **Financial Fraud Anomaly Detector** using Python and Isolation Forest
+- Open to **Data Science, Data Analyst, and Associate PM** opportunities
 
 ```text
  _____ ___ ___ _  _   ___ _____ _   ___ _  __
