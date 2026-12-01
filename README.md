@@ -1,11 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:70a5fd&height=200&section=header&text=Dheeraj%20Kumar&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20%26%20Data%20Science%20Undergrad%20%7C%20Full-Stack%20%26%20ML%20Builder&descAlignY=60&descSize=18" width="100%" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=FFFFFF&center=true&vCenter=true&width=480&height=45&lines=Hi%2C+I'm+Dheeraj+Kumar+%F0%9F%91%8B" alt="Header" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=70A5FD&center=true&vCenter=true&width=480&height=35&lines=Full-Stack+Web+Apps+with+Node.js;ML+Anomaly+Detection+in+Python;Computer+Vision+%26+IoT+Automation" alt="Subheader" />
 </div>
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=600&lines=Building+Full-Stack+Web+Apps+with+Node.js;Training+Anomaly+Detection+Models+in+Python;Computer+Vision+%26+Hardware+Automation" alt="Typing SVG" />
-</div>
-
 ---
 
 ### About Me
