@@ -31,3 +31,6 @@
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=CodedByDheeraj&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
   <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=CodedByDheeraj&theme=tokyonight&hide_border=true&background=0d1117" />
 </div>
+
+![Snake animation](https://raw.githubusercontent.com/CodedByDheeraj/CodedByDheeraj/output/github-contribution-grid-snake-dark.svg)
+
