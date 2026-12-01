@@ -1,9 +1,7 @@
 <div align="center">
   <h1>Hi, I'm Dheeraj Kumar 👋</h1>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=70A5FD&center=true&vCenter=true&width=520&height=35&lines=SQL+%26+Python+Data+Analytics;Retail+Finance+%26+Risk+Modeling;Fraud+%26+Anomaly+Detection+Systems" alt="Subheader" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=70A5FD&center=true&vCenter=true&width=700&height=48&lines=SQL+%26+Python+Data+Analytics;Retail+Finance+%26+Risk+Modeling;Fraud+%26+Anomaly+Detection+Systems" alt="Subheader" />
 </div>
-
----
 
 ### About Me
 - Pursuing **B.Tech in CSE (Data Science)** at IILM University, Greater Noida (2023–2027)
