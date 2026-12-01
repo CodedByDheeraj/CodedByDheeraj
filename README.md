@@ -1,5 +1,6 @@
 <div align="center">
-  <h1>Hi, I'm Dheeraj Kumar 👋</h1>
+  <img src="./banner.svg" width="100%" alt="Dheeraj Kumar Banner" />
+  <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1000&color=70A5FD&center=true&vCenter=true&width=480&height=35&lines=Full-Stack+Web+Apps+with+Node.js;ML+Anomaly+Detection+in+Python;Computer+Vision+%26+IoT+Automation" alt="Subheader" />
 </div>
 
