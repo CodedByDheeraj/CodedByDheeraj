@@ -1,7 +1,14 @@
 <div align="center">
-  <img src="./banner.svg?v=3" width="92%" alt="Dheeraj Kumar Banner" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&pause=1000&color=70A5FD&center=true&vCenter=true&width=460&height=28&lines=Full-Stack+Web+Apps+with+Node.js;ML+Anomaly+Detection+in+Python;Computer+Vision+%26+IoT+Automation" alt="Subheader" />
+  <img src="./banner.svg?v=3" width="100%" alt="Dheeraj Kumar Banner" />
 </div>
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1000&color=70A5FD&center=true&vCenter=true&width=480&height=26&lines=Full-Stack+Web+Apps+with+Node.js;ML+Anomaly+Detection+in+Python;Computer+Vision+%26+IoT+Automation" alt="Subheader" />
+    </td>
+  </tr>
+</table>
 
 ---
 
