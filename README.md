@@ -3,7 +3,7 @@
 ---
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1000&color=70A5FD&center=true&vCenter=true&width=480&height=26&lines=Full-Stack+Web+Apps+with+Node.js;ML+Anomaly+Detection+in+Python;Computer+Vision+%26+IoT+Automation" alt="Subheader" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=760&height=38&lines=Full-Stack+Web+Apps+with+Node.js;ML+Anomaly+Detection+in+Python;Computer+Vision+%26+IoT+Automation" width="100%" alt="Subheader" />
 </div>
 
 ---
